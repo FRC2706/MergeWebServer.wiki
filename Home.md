@@ -1,1 +1,3 @@
-Welcome to the MergeWebServer wiki!
+Here's a wiki.
+
+Use it.
