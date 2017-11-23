@@ -1,7 +1,3 @@
-# Matches list
-
-To get a list of matches from a given competition, use `/matches/list?competition=COMPETITIONNAME`, although do note that this functionality is exactly the same as [Competition Details](https://github.com/FRC2706/MergeWebServer/wiki/Competitions#competition-details)
-
 # Match details
 
 Using `/matches/list?competition=COMPETITIONNAME&match=MATCHNUMBER` to get detailed info on a match, where `COMPETITIONNAME` is the name of the competition and `MATCHNUMBER` is the match number
