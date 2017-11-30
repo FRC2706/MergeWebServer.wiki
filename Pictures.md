@@ -1,0 +1,2 @@
+# Creating pictures
+You can create pictures with `/pictures/create?team=TEAMNUMBER&type=PICTURETYPE&link=PICTUREURL`, where `TEAMNUMBER` is the number of the team the picture is of, `PICTURETYPE` is the type of picture (just a string; it can be whatever you desire), and `PICTUREURL` is the URL to the picture. If the creation failed, it will return `null`, and if it succeeds, it will return `success`
