@@ -1,1 +1,1 @@
-Types of Request
+Types of Requests
