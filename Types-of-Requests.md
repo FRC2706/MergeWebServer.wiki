@@ -1,0 +1,1 @@
+Just the different types of requests you can make to the server
