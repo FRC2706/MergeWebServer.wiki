@@ -1,2 +1,0 @@
-# Create comments
-You can create a comment with `/comments/create?team=TEAMNUMBER&body=COMMENTTEXT`, where `TEAMNUMBER` is the team number of the team the comment is on, and `COMMENTTEXT` is the body of the comment. If the creation failed, it will return `null`, and if it succeeds it returns `success`
