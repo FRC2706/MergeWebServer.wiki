@@ -92,11 +92,10 @@ Details of a match can be retrieved with `/matches/show?competition=COMPETITIONN
     "events":[
         {
             "success":true,
-            "start_time":null,
+            "start_time":"2017-11-30T00:00:00.000Z",
             "end_time":"2017-11-30T00:00:00.000Z",
-            "goal":{
-                "name":"explode"
-            }
+            "name": "win",
+            "team": 2706
         }
     ]
 }
