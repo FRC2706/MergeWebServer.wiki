@@ -95,6 +95,7 @@ Details of a match can be retrieved with `/matches/show?competition=COMPETITIONN
             "start_time":"2017-11-30T00:00:00.000Z",
             "end_time":"2017-11-30T00:00:00.000Z",
             "goal": "win",
+            "extra": "some extra data",
             "team": 2706
         }
     ]
