@@ -32,6 +32,7 @@ The team details gives you a single JSON object containing the name, number, OPR
             "link":"http://beancode.org/eastereggs/help.php"
         }
     ]
+    "key":"somekey"
 }
 ```
 
@@ -46,14 +47,12 @@ You can create pictures with `/pictures/create?team=TEAMNUMBER&type=PICTURETYPE&
 You can get a list of all the competitions in the database with `/competitions/list`. It will give you back an array of JSON objects containing only the names of the competitions. For example:
 ```
 [
-    {"name":"mmmmm"}
+    {"key":"somekey"}
 ]
 ```
 
-_Note: 'mmmmm' is not an actual competition_
-
 ## Show
-Details of a competition can be fetched with `/competitions/show?competition=COMPETITIONNAME`, where `COMPETITIONNAME` is the name of the competition.
+Details of a competition can be fetched with `/competitions/show?competition=COMPETITIONKEY`, where `COMPETITIONKEY` is the key for the competition.
 
 This returns a JSON object containing the name and location of the competition, as well as the teams going to the competition and the matches in the competition. For example:
 ```
@@ -69,16 +68,17 @@ This returns a JSON object containing the name and location of the competition, 
             "red1":2706,
             "red2":2706,
             "red3":2706,
-            "competition_id":1,
+            "competition_key":"somekey",
             "start_time":"2017-11-15T20:54:15.000Z",
             "match_number":1
+            "key":"somekey"
         }
     ]
 }
 ```
 
 ## Show matches
-Details of a match can be retrieved with `/matches/show?competition=COMPETITIONNAME&match=MATCHNUMBER`, where `COMPETITIONNAME` is the name of the competition the match is in, and `MATCHNUMBER` is the match number. This returns a JSON object containing the teams in the match and the time the match started/starts, as well as all the events attached to that match (which contains the time (relative to the match start time) the event occurred, the team who did the event, the goal of the event, the time the event ended, and whether or not the event was a success). For example:
+Details of a match can be retrieved with `/matches/show?competition=COMPETITIONKEY&match=MATCHKEY`, where `COMPETITIONKEY` is the key for the competition the match is in, and `MATCHKEY` is key for the match. This returns a JSON object containing the teams in the match and the time the match started/starts, as well as all the events attached to that match (which contains the time in seconds (relative to the match start time) the event occurred, the team who did the event, the goal of the event, the time the event ended, and whether or not the event was a success). For example:
 ```
 {
     "blue1":null,
@@ -92,8 +92,8 @@ Details of a match can be retrieved with `/matches/show?competition=COMPETITIONN
     "events":[
         {
             "success":true,
-            "start_time":"2017-11-30T00:00:00.000Z",
-            "end_time":"2017-11-30T00:00:00.000Z",
+            "start_time":"0",
+            "end_time":"1",
             "goal": "win",
             "extra": "some extra data",
             "team": 2706
