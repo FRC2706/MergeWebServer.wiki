@@ -56,3 +56,6 @@ Details of a match can be retrieved with `/matches/show?competition=COMPETITIONK
     ]
 }
 ```
+
+## Adding events
+An event can be added to a match with `/events/create?match=MATCHKEY&team=TEAMNUMBER&goal=GOAL&success=SUCCESS&start=STARTTIME&end=ENDTIME&extra=EXTRA`, where `MATCHKEY` is the key for the match being added to, `TEAMNUMBER` is the number of the team who performed the event, `GOAL` is the action the team was trying to perform, `SUCCESS` is whether or not they succeeded, `STARTTIME` is the time the event started, where `0` is the start of the match, `ENDTIME` is the time the event ended, where `0` is the start of the match, and `EXTRA` is any extra data attached to the event
