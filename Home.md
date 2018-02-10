@@ -1,5 +1,8 @@
 Note: Everything the server gives back is JSON, and it will never give back newlines. I just formatted the examples to make them easier to read
 
 ## Index
-* [[Teams, comments, and pictures|Teams, comments, and pictures]]
-* [[Competitions, matches, and events|Competitions, events, and matches]]
+* [[Teams|Teams, comments, and pictures#list-teams]]
+* [[Comments|Teams, comments, and pictures#create-comments]]
+* [[Pictures|Teams, comments, and pictures#link-pictures]]
+* [[Competitions|Competitions, events, and matches#list-competitions]]
+* [[Matches|Competitions, events, and matches#show-matches]]
