@@ -51,7 +51,9 @@ Details of a match can be retrieved with `/matches/show?competition=COMPETITIONK
             "end_time":"1",
             "goal": "win",
             "extra": "some extra data",
-            "team": 2706
+            "team": {
+                "number": 2706
+            }
         }
     ]
 }
