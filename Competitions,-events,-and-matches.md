@@ -2,7 +2,7 @@
 You can get a list of all the competitions in the database with `/competitions/list`. It will give you back an array of JSON objects containing only the names of the competitions. For example:
 ```
 [
-    {"key":"somekey"}
+    {"key":"somekey","name":"somename"}
 ]
 ```
 
